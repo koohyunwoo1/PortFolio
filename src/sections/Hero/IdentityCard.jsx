@@ -33,14 +33,14 @@ const IdentityCard = () => (
       </div>
     </div>
 
-    {latestCertificate && (
-      <div className={`${styles.float} ${styles.floatTop}`}>
-        <span className={styles.floatIcon}>
-          <FaCheck />
-        </span>
-        {latestCertificate.title} {latestCertificate.subtitle}
-      </div>
-    )}
+    {/* {latestCertificate && (
+      // <div className={`${styles.float} ${styles.floatTop}`}>
+      //   <span className={styles.floatIcon}>
+      //     <FaCheck />
+      //   </span>
+      //   {latestCertificate.title} {latestCertificate.subtitle}
+      // </div>
+    )} */}
     <div className={`${styles.float} ${styles.floatBottom}`}>
       <span className={`${styles.floatIcon} ${styles.floatIconPrimary}`}>
         <FaCode />

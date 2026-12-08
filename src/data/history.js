@@ -87,7 +87,7 @@ export const education = [
 ];
 
 export const certificates = [
-  { title: "정보처리기사", subtitle: "필기 합격", period: "2025.02" },
+  // { title: "정보처리기사", subtitle: "필기 합격", period: "2025.02" },
   { title: "자동차운전면허 2종 보통", subtitle: "취득", period: "2025.02" },
   { title: "빅데이터 준전문가(ADsP)", subtitle: "취득", period: "2023.06" },
 ];
