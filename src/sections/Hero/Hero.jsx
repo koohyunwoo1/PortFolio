@@ -28,7 +28,7 @@ const STATS = [
       [careerMonths % 12, "개월"],
     ].filter(([value]) => value > 0),
   },
-  { label: "팀 프로젝트", parts: [[projects.length, "건"]] },
+  { label: "프로젝트", parts: [[projects.length, "건"]] },
   { label: "SW 집중 교육", parts: [[profile.trainingHours.toLocaleString(), "시간"]] },
 ];
 

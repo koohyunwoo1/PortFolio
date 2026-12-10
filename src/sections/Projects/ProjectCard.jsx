@@ -14,6 +14,11 @@ const ProjectCard = ({ project, onSelect }) => {
       </div>
       <div className={styles.body}>
         <p className={styles.period}>{project.period}</p>
+        {project.type === "personal" && (
+          <div className={styles.badge}>
+            <Tag variant="positive">개인 프로젝트 · 배포 운영 중</Tag>
+          </div>
+        )}
         <h3 className={styles.title}>{project.title}</h3>
         <p className={styles.summary}>{project.summary}</p>
         <div className={styles.tags}>

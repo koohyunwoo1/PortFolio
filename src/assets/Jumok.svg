@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <rect width="1600" height="900" fill="#0a0a0a"/>
+  <g stroke="#1c1c1c" stroke-width="2">
+    <line x1="0" y1="225" x2="1600" y2="225"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="675" x2="1600" y2="675"/>
+  </g>
+  <!-- 일봉 캔들 -->
+  <g>
+    <rect x="900" y="560" width="34" height="110" rx="4" fill="#4b8bff"/><line x1="917" y1="530" x2="917" y2="700" stroke="#4b8bff" stroke-width="4"/>
+    <rect x="970" y="500" width="34" height="120" rx="4" fill="#ff5a5a"/><line x1="987" y1="470" x2="987" y2="650" stroke="#ff5a5a" stroke-width="4"/>
+    <rect x="1040" y="450" width="34" height="90" rx="4" fill="#ff5a5a"/><line x1="1057" y1="420" x2="1057" y2="570" stroke="#ff5a5a" stroke-width="4"/>
+    <rect x="1110" y="470" width="34" height="80" rx="4" fill="#4b8bff"/><line x1="1127" y1="445" x2="1127" y2="580" stroke="#4b8bff" stroke-width="4"/>
+    <rect x="1180" y="380" width="34" height="130" rx="4" fill="#ff5a5a"/><line x1="1197" y1="350" x2="1197" y2="540" stroke="#ff5a5a" stroke-width="4"/>
+    <rect x="1250" y="320" width="34" height="100" rx="4" fill="#ff5a5a"/><line x1="1267" y1="290" x2="1267" y2="450" stroke="#ff5a5a" stroke-width="4"/>
+    <rect x="1320" y="340" width="34" height="70" rx="4" fill="#4b8bff"/><line x1="1337" y1="310" x2="1337" y2="440" stroke="#4b8bff" stroke-width="4"/>
+    <rect x="1390" y="230" width="34" height="140" rx="4" fill="#ff5a5a"/><line x1="1407" y1="200" x2="1407" y2="400" stroke="#ff5a5a" stroke-width="4"/>
+  </g>
+  <polyline points="880,640 950,580 1020,520 1090,500 1160,450 1230,390 1300,380 1370,320 1440,260" fill="none" stroke="#c6f432" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <!-- 로고 -->
+  <text x="140" y="430" fill="#ffffff" font-size="190" font-weight="800" letter-spacing="-6">주목</text>
+  <rect x="560" y="370" width="52" height="52" rx="12" fill="#c6f432"/>
+  <text x="146" y="530" fill="#9a9a9a" font-size="48" font-weight="600">관심종목 소식을 한 곳에서</text>
+  <text x="146" y="610" fill="#c6f432" font-size="34" font-weight="700" letter-spacing="4">DART · 공공데이터 · 시세</text>
+</svg>

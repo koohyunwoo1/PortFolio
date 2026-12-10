@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FaGithub } from "react-icons/fa";
+import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 import Modal from "../../components/ui/Modal";
 import Button from "../../components/ui/Button";
 import Tag from "../../components/ui/Tag";
@@ -29,9 +29,16 @@ const ProjectModal = ({ project, onClose }) => {
           <p className={styles.period}>{project.period}</p>
           <h2 className={styles.title}>{project.title}</h2>
           <p className={styles.summary}>{project.summary}</p>
-          <Button href={project.link} external variant="dark" size="sm" className={styles.github}>
-            <FaGithub aria-hidden /> GitHub
-          </Button>
+          <div className={styles.links}>
+            {project.site && (
+              <Button href={project.site} external size="sm">
+                <FaExternalLinkAlt aria-hidden /> 서비스 바로가기
+              </Button>
+            )}
+            <Button href={project.link} external variant="dark" size="sm">
+              <FaGithub aria-hidden /> GitHub
+            </Button>
+          </div>
         </header>
 
         <dl className={styles.facts}>
@@ -70,6 +77,7 @@ const ProjectModal = ({ project, onClose }) => {
           </div>
         </section>
 
+        {project.images.length > 0 && (
         <section className={styles.block}>
           <h3 className={styles.blockTitle}>
             화면
@@ -88,6 +96,7 @@ const ProjectModal = ({ project, onClose }) => {
             ))}
           </div>
         </section>
+        )}
       </Modal>
 
       <ImageLightbox src={selectedImage} onClose={() => setSelectedImage(null)} />

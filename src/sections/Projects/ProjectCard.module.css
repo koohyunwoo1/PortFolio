@@ -85,3 +85,7 @@
 .card:hover .more svg {
   transform: translateX(4px);
 }
+
+.badge {
+  margin-top: var(--space-2);
+}

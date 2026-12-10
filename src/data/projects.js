@@ -2,11 +2,84 @@ import RunUsThumbnail from "../assets/RunUs.png";
 import PillSooThumbnail from "../assets/PillSoo.png";
 import MusicThumbnail from "../assets/Music.png";
 import GflexThumbnail from "../assets/Gflex.png";
+import JumokThumbnail from "../assets/Jumok.svg";
 
 const screenshots = (dir, count, ext) =>
   Array.from({ length: count }, (_, index) => `/assets/${dir}/image${index}.${ext}`);
 
 export const projects = [
+  {
+    id: "jumok",
+    title: "주목",
+    type: "personal",
+    summary: "공시(DART)·공공데이터 시세를 한 화면에 모은 관심종목 서비스 (웹·모바일웹)",
+    thumbnail: JumokThumbnail,
+    images: [],
+    period: "2026.12 (개인 프로젝트, 운영 중)",
+    link: "https://github.com/koohyunwoo1/Toy-Project",
+    site: "https://jumok.duckdns.org",
+    skills: [
+      "React",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "zustand",
+      "lightweight-charts",
+      "DART Open API",
+      "공공데이터포털 API",
+      "Kakao OAuth",
+    ],
+    tools: ["Oracle Cloud", "Nginx", "PM2", "GitHub Actions", "Neon"],
+    team: "1명 (개인 프로젝트)",
+    roles: ["기획", "프론트엔드", "백엔드", "배포·운영"],
+    features: [
+      {
+        title: "배포 · 인프라 (월 0원 운영)",
+        items: [
+          "Oracle Cloud(Ubuntu) 서버에 Nginx 리버스 프록시 + PM2로 React/Express 직접 배포, Let's Encrypt로 HTTPS 적용",
+          "화면과 API를 같은 도메인으로 묶어 httpOnly·Secure·SameSite 쿠키 인증 문제를 해결하고, 백엔드는 127.0.0.1에만 바인딩",
+          "GitHub Actions로 PR 검사(lint·build) 및 master 머지 시 자동 배포, 배포 전용 SSH 키는 deploy.sh만 실행하도록 권한 최소화",
+          "SSH 키 전용 인증, fail2ban, 자동 보안 업데이트 등 서버 보안 기본 설정",
+        ],
+      },
+      {
+        title: "공공데이터 시세 · 차트",
+        items: [
+          "공공데이터포털(금융위원회) 주식·ETF·ETN·지수 시세 API로 종가·등락률·일봉 캔들 차트(1개월~전체) 구현",
+          "종목마다 호출하지 않고 전 종목 스냅샷(약 4,400건)을 한 번 받아 30분 캐시 → 관심종목·등락률 순위·시총 상위가 같은 데이터 사용",
+          "주가 탭: 지수 4종, 등락률 상위·하위, 코스피·코스닥 업종 지수 기반 업종별 등락",
+          "공공누리 제4유형(변경 금지) 조건에 맞춰 원래 값을 그대로 표시하고, 화면마다 출처·기준일 표기",
+        ],
+      },
+      {
+        title: "DART 공시 수집 · 원문 보기",
+        items: [
+          "관심종목 공시를 서버 시작 직후 + 60분마다 자동 수집, UNNEST로 한 번의 쿼리에 일괄 저장",
+          "공시 원문(zip → XML)이 euc-kr로 선언됐지만 실제로는 UTF-8인 문제를 찾아 UTF-8 우선 → EUC-KR 순으로 디코딩",
+          "외부 HTML을 화이트리스트 방식으로 재구성해 XSS를 막고 DB에 캐시한 뒤 사이트 안에서 표시",
+        ],
+      },
+      {
+        title: "검색 · 회원 · 커뮤니티",
+        items: [
+          "초성(ㅅㅅㅈㅈ)·별칭(삼전)·부분 일치 + 시가총액 순 정렬 한글 종목 검색, 어느 화면에서든 '/' 키로 검색",
+          "JWT httpOnly 쿠키 + 카카오 OAuth(state로 CSRF 방지) 로그인, 로그인 후 원래 페이지로 복귀",
+          "종목 토론방·자유게시판(글·댓글·좋아요), 경제 캘린더(관심종목 공시 + 금통위·FOMC)",
+          "다크/라이트 테마(디자인 토큰), 720px 이하 하단 탭바 등 모바일웹 대응",
+        ],
+      },
+      {
+        title: "고민하고 해결한 것",
+        items: [
+          "기능보다 출처: 비공식 시세 수집의 약관·재배포 문제를 확인하고 공공데이터로 전면 교체, 실시간·분봉 기능은 덜어냄",
+          "공공데이터 문서와 달리 오퍼레이션 이름에 _V2 접미사가 필요하다는 것을 직접 요청해 보며 찾아냄",
+          "재배포(PM2 재시작)마다 타이머가 초기화되어 수집 배치가 한 번도 돌지 않던 문제를 PM2 로그로 찾아 수정",
+          "운영 .env URL 오타가 악성 도메인 리다이렉트로 이어진 장애를 리다이렉트 경로 추적으로 해결",
+          "회원 탈퇴 시 CASCADE로 어긋나는 좋아요·댓글 수를 같은 트랜잭션에서 먼저 보정",
+        ],
+      },
+    ],
+  },
   {
     id: "runus",
     title: "RunUs",
